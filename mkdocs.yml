@@ -7,6 +7,7 @@ docs_dir: docs
 nav:
   - Home: index.md
   - API: api.md
+  - Offline Acceptance: acceptance.md
   - Examples:
       - "Train resnet50 Multiray": examples/train-resnet50-multiray-wds.ipynb
       - "Train resnet50": examples/train-resnet50-wds.ipynb
